@@ -1,0 +1,21 @@
+{
+  "content": "fdgfg",
+  "id": "810de76f-6e84-4df8-9621-d8bd65401ada",
+  "status": "SUCCESS",
+  "attemptCount": 1,
+  "nextScheduledRetryAt": null,
+  "createdAt": 1766066235387,
+  "lastUpdated": 1766066235391,
+  "history": [
+    {
+      "timestamp": 1766066235387,
+      "status": "CREATED",
+      "note": "Message received"
+    },
+    {
+      "timestamp": 1766066235391,
+      "status": "SUCCESS",
+      "note": "Attempt 1 succeeded"
+    }
+  ]
+}
